@@ -1,1 +1,1 @@
-<footer> All rights reserved, Ijay.💖/footer> 
+<footer> All rights reserved, Ijay💖</footer> 
